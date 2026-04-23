@@ -1,6 +1,6 @@
 # code-server on GCP — moved to **inqspace**
 
-The canonical **Dockerfile**, **Cloud Build** config, **deploy scripts**, and **`aipa-lecturer-bridge`** extension for Inquiry Institute live in the **[InquiryInstitute/inqspace](https://github.com/InquiryInstitute/inqspace)** repository:
+The canonical **Dockerfile**, **Cloud Build** config, **deploy scripts**, and **`aipa-lecturer-bridge`** extension for Castalia Institute live in the **[InquiryInstitute/inqspace](https://github.com/InquiryInstitute/inqspace)** repository:
 
 - **`infra/code-server-gcp/`** — image + Cloud Run deploy  
 - **`extensions/aipa-lecturer-bridge/`** — VS Code / code-server WebSocket bridge  

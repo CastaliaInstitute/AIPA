@@ -26,7 +26,7 @@ AIPA.adoc  →  AsciiDoctor (DocBook5)  →  AIPA.xml  →  Pandoc (LaTeX)  → 
 | **Cover** | `cover.png` in project root (optional) | Full-bleed first page; PDF page size = image dimensions @ 300 DPI |
 | Half-title | Title only, centered | `\begin{center}\vspace*{\fill}...\end{center}\clearpage` |
 | Title page | Title, subtitle | Centered, vertical stretch |
-| Copyright | © 2026 Inquiry Institute | Left-aligned |
+| Copyright | © 2026 Castalia Institute | Left-aligned |
 | Dedication | (empty/TODO) | — |
 | **Preface** | Distinguishing features, Overview, Using this Book, Acknowledgements | `\subsection` + `\subsubsection` sections |
 | **Summary of Contents** | Parts (I–IV) and Chapters (1–12) only; roman numerals for Parts | Inside Preface; `[upperroman]` ordered list |

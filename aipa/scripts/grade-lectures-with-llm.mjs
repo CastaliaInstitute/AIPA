@@ -5,7 +5,7 @@
  * AIPA_LECTURE_GRADES.md (or --output path).
  *
  * Prerequisites: llm-reviews/*.md from review-lectures-with-llm.mjs
- *   SUPABASE_URL and SUPABASE_ANON_KEY (or ../Inquiry.Institute/.env.local)
+ *   SUPABASE_URL and SUPABASE_ANON_KEY (or ../castalia.institute/.env.local)
  *
  * Usage:
  *   cd aipa && node scripts/grade-lectures-with-llm.mjs [--dry-run] [--limit N] [--output path] [--reviews-dir DIR]
@@ -40,8 +40,8 @@ function loadEnvFromFile(envPath) {
 }
 function loadEnvFromInquiryInstitute() {
   const dirs = [
-    path.join(REPO_ROOT, '..', 'Inquiry.Institute'),
-    path.join(process.env.HOME || process.env.USERPROFILE || '', 'GitHub', 'Inquiry.Institute'),
+    path.join(REPO_ROOT, '..', 'castalia.institute'),
+    path.join(process.env.HOME || process.env.USERPROFILE || '', 'GitHub', 'castalia.institute'),
   ]
   for (const dir of dirs) {
     if (!dir) continue

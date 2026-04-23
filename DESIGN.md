@@ -366,7 +366,7 @@ It does not teach AI as a subject.
 
 ## 15. LLM-assisted lecture review
 
-Lecture prose and PlantUML diagrams can be reviewed and revised with the **Supabase llm-gateway** from [Inquiry.Institute](https://github.com/.../Inquiry.Institute). From the `aipa` directory, set `SUPABASE_URL` and `SUPABASE_ANON_KEY` (same project as Inquiry.Institute), then run:
+Lecture prose and PlantUML diagrams can be reviewed and revised with the **Supabase llm-gateway** from [castalia.institute](https://github.com/.../castalia.institute). From the `aipa` directory, set `SUPABASE_URL` and `SUPABASE_ANON_KEY` (same project as castalia.institute), then run:
 
 ```bash
 node scripts/review-lectures-with-llm.mjs

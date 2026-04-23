@@ -7,7 +7,7 @@
  * 3. Apply: run apply-revisions.mjs (with --backup) → source lectures updated
  * 4. Review again: run review-lectures-with-llm.mjs --output-dir llm-reviews-round2 → round-2 reviews
  *
- * Prerequisites: SUPABASE_URL, SUPABASE_ANON_KEY (or ../Inquiry.Institute/.env.local)
+ * Prerequisites: SUPABASE_URL, SUPABASE_ANON_KEY (or ../castalia.institute/.env.local)
  *
  * Usage:
  *   cd aipa && node scripts/review-revise-review.mjs [--limit N] [--no-apply] [--no-round2]

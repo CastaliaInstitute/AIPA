@@ -23,7 +23,7 @@ const REPO_ROOT = path.resolve(AIPA_ROOT, '..')
 const ELEVATED_DIR = path.join(AIPA_ROOT, 'llm-elevated')
 
 function loadEnvFromInquiryInstitute() {
-  const envPath = path.join(REPO_ROOT, '..', 'Inquiry.Institute', '.env.local')
+  const envPath = path.join(REPO_ROOT, '..', 'castalia.institute', '.env.local')
   if (!fs.existsSync(envPath)) return
   const text = fs.readFileSync(envPath, 'utf8')
   for (const line of text.split('\n')) {

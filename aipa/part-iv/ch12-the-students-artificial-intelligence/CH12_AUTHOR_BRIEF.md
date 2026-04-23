@@ -70,7 +70,7 @@ Preserve **exact AsciiDoc and PlantUML syntax** (attributes, `pass:q[]`, `<<ref>
 
 ## Running the ask-faculty workflow
 
-From the `aipa` directory, with `SUPABASE_URL` and `SUPABASE_ANON_KEY` set (e.g. from Inquiry.Institute):
+From the `aipa` directory, with `SUPABASE_URL` and `SUPABASE_ANON_KEY` set (e.g. from castalia.institute):
 
 ```bash
 cd aipa

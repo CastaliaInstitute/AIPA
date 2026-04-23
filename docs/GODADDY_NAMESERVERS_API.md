@@ -32,13 +32,13 @@ You can **set or reset** domain nameservers programmatically using the GoDaddy D
 }
 ```
 
-**Example (inquiry.institute → Route 53):**
+**Example (castalia.institute → Route 53):**
 
 ```bash
 export GODADDY_KEY="your_key"
 export GODADDY_SECRET="your_secret"
 
-curl -X PATCH "https://api.godaddy.com/v1/domains/inquiry.institute" \
+curl -X PATCH "https://api.godaddy.com/v1/domains/castalia.institute" \
   -H "Authorization: sso-key $GODADDY_KEY:$GODADDY_SECRET" \
   -H "Content-Type: application/json" \
   -d '{

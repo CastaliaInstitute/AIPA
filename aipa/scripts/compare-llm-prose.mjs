@@ -42,7 +42,7 @@ const GRADES_FILE_DEFAULT = path.join(REPO_ROOT, 'AIPA_LECTURE_GRADES.md')
 
 function loadEnvFromInquiryInstitute() {
   const repoRoot = path.resolve(AIPA_ROOT, '..')
-  const envPath = path.join(repoRoot, '..', 'Inquiry.Institute', '.env.local')
+  const envPath = path.join(repoRoot, '..', 'castalia.institute', '.env.local')
   if (!fs.existsSync(envPath)) return
   const text = fs.readFileSync(envPath, 'utf8')
   for (const line of text.split('\n')) {
@@ -96,7 +96,7 @@ function gradeAtOrBelow(grade, threshold) {
 }
 
 if (!dryRun && (!SUPABASE_URL || !SUPABASE_ANON_KEY)) {
-  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../Inquiry.Institute/.env.local)')
+  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../castalia.institute/.env.local)')
   process.exit(1)
 }
 if (!dryRun && USE_BEDROCK) {

@@ -1,19 +1,19 @@
 # Reviewing lectures with the Supabase LLM gateway
 
-AIPA can use the **Supabase llm-gateway** (from the [Inquiry.Institute](https://github.com/.../Inquiry.Institute) repo) to have an LLM review each lecture and its PlantUML diagrams. The script writes Markdown reviews and optional revision suggestions so you can edit lectures by hand.
+AIPA can use the **Supabase llm-gateway** (from the [castalia.institute](https://github.com/.../castalia.institute) repo) to have an LLM review each lecture and its PlantUML diagrams. The script writes Markdown reviews and optional revision suggestions so you can edit lectures by hand.
 
 ## Prerequisites
 
 1. **Gateway deployed**  
-   In the Inquiry.Institute repo, deploy the Edge Function:
+   In the castalia.institute repo, deploy the Edge Function:
    ```bash
-   cd ../Inquiry.Institute
+   cd ../castalia.institute
    ./scripts/deploy-llm-gateway.sh
    ```
-   See `Inquiry.Institute/supabase/functions/llm-gateway/README.md` and `LLM_GATEWAY_AND_VECTOR_RAG_SETUP.md` for keys and setup.
+   See `castalia.institute/supabase/functions/llm-gateway/README.md` and `LLM_GATEWAY_AND_VECTOR_RAG_SETUP.md` for keys and setup.
 
 2. **Env in AIPA**  
-   From the same Supabase project (e.g. copy from Inquiry.Institute `.env.local`):
+   From the same Supabase project (e.g. copy from castalia.institute `.env.local`):
    - `SUPABASE_URL` — e.g. `https://xougqdomkoisrxdnagcj.supabase.co`
    - `SUPABASE_ANON_KEY` — the anon/public key
 
@@ -111,7 +111,7 @@ node scripts/compare-llm-prose.mjs --grades-file ../AIPA_LECTURE_GRADES.md --rev
 
 - **Output:** `llm-compare/default/<slug>.adoc` and `llm-compare/llama405b/<slug>.adoc`.
 - **Options:** `--limit N` (default 3 when no grades file; no limit when using grades file), `--reviews-dir DIR`, `--model405b <id>`. With `--grades-file PATH`: only lectures graded C or D are compared (use `--min-grade B` to include B, or `--min-grade D` for D only).
-- **Requirement:** The Supabase llm-gateway must accept an optional `model` field in the request body and forward it to the provider (e.g. OpenRouter). If the gateway does not support this yet, add it in Inquiry.Institute’s `llm-gateway` Edge Function.
+- **Requirement:** The Supabase llm-gateway must accept an optional `model` field in the request body and forward it to the provider (e.g. OpenRouter). If the gateway does not support this yet, add it in castalia.institute’s `llm-gateway` Edge Function.
 
 Then diff to judge:  
 `diff llm-compare/default/ch06-lecture-07.adoc llm-compare/llama405b/ch06-lecture-07.adoc`

@@ -6,7 +6,7 @@
  *
  * Prerequisites:
  *   - llm-reviews/*.md from review-lectures-with-llm.mjs
- *   - SUPABASE_URL and SUPABASE_ANON_KEY (or load from ../Inquiry.Institute/.env.local)
+ *   - SUPABASE_URL and SUPABASE_ANON_KEY (or load from ../castalia.institute/.env.local)
  *
  * Usage:
  *   cd aipa && node scripts/revise-lectures-with-llm.mjs [--dry-run] [--limit N] [--skip-existing] [--model ID]
@@ -23,7 +23,7 @@ const REVISIONS_DIR = path.join(AIPA_ROOT, 'llm-revisions')
 
 function loadEnvFromInquiryInstitute() {
   const repoRoot = path.resolve(AIPA_ROOT, '..')
-  const envPath = path.join(repoRoot, '..', 'Inquiry.Institute', '.env.local')
+  const envPath = path.join(repoRoot, '..', 'castalia.institute', '.env.local')
   if (!fs.existsSync(envPath)) return
   const text = fs.readFileSync(envPath, 'utf8')
   for (const line of text.split('\n')) {
@@ -48,7 +48,7 @@ const modelIdx = args.indexOf('--model')
 const MODEL = modelIdx >= 0 && args[modelIdx + 1] ? args[modelIdx + 1] : null
 
 if (!dryRun && (!SUPABASE_URL || !SUPABASE_ANON_KEY)) {
-  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../Inquiry.Institute/.env.local)')
+  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../castalia.institute/.env.local)')
   process.exit(1)
 }
 

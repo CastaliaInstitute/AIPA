@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
  * Review each AIPA lecture (and its diagrams) using the Supabase llm-gateway
- * from ../Inquiry.Institute. Writes review + revision suggestions to
+ * from ../castalia.institute. Writes review + revision suggestions to
  * aipa/llm-reviews/<chapter>-<lecture>.md
  *
  * Prerequisites:
- *   - SUPABASE_URL and SUPABASE_ANON_KEY (from Inquiry.Institute .env or Supabase dashboard)
- *   - llm-gateway Edge Function deployed (see ../Inquiry.Institute/scripts/deploy-llm-gateway.sh)
+ *   - SUPABASE_URL and SUPABASE_ANON_KEY (from castalia.institute .env or Supabase dashboard)
+ *   - llm-gateway Edge Function deployed (see ../castalia.institute/scripts/deploy-llm-gateway.sh)
  *
  * Usage:
  *   cd aipa && node scripts/review-lectures-with-llm.mjs [--dry-run] [--limit N] [--revise] [--model ID]
@@ -45,8 +45,8 @@ function loadEnvFromFile(envPath) {
 function loadEnvFromInquiryInstitute() {
   const repoRoot = path.resolve(AIPA_ROOT, '..', '..')
   const dirs = [
-    path.join(repoRoot, 'Inquiry.Institute'),
-    path.join(process.env.HOME || process.env.USERPROFILE || '', 'GitHub', 'Inquiry.Institute'),
+    path.join(repoRoot, 'castalia.institute'),
+    path.join(process.env.HOME || process.env.USERPROFILE || '', 'GitHub', 'castalia.institute'),
   ]
   for (const dir of dirs) {
     if (!dir) continue
@@ -74,7 +74,7 @@ const BEDROCK_REGION = bedrockRegionIdx >= 0 && args[bedrockRegionIdx + 1]
 const BEDROCK_MODEL = USE_BEDROCK ? (modelIdx >= 0 && args[modelIdx + 1] ? args[modelIdx + 1] : 'openai.gpt-oss-120b-1:0') : null
 
 if (!dryRun && !USE_BEDROCK && (!SUPABASE_URL || !SUPABASE_ANON_KEY)) {
-  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../Inquiry.Institute/.env.local), or use --bedrock')
+  console.error('Set SUPABASE_URL and SUPABASE_ANON_KEY (e.g. from ../castalia.institute/.env.local), or use --bedrock')
   process.exit(1)
 }
 if (!dryRun && USE_BEDROCK && (!process.env.AWS_ACCESS_KEY_ID && !process.env.AWS_SECRET_ACCESS_KEY && !process.env.AWS_PROFILE)) {

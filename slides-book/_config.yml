@@ -1,6 +1,6 @@
 # Jupyter Book — slides (code-server + lecturer demos)
 title: "AIPA — Slides"
-author: Inquiry Institute
+author: Castalia Institute
 copyright: ""
 
 sphinx:
@@ -49,7 +49,7 @@ html:
   use_repository_button: true
   use_edit_page_button: true
   extra_footer: |
-    <p>© 2026 Inquiry Institute · Slides + code-server demos</p>
+    <p>© 2026 Castalia Institute · Slides + code-server demos</p>
 
 parse:
   myst_enable_extensions:
